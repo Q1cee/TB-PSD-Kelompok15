@@ -3,11 +3,10 @@ SiPus - Sistem Peminjaman Perpustakaan Mini
 Tugas Besar Proyek Pemrograman dan Struktur Data
 ================================================================================
 
-Kelompok   : 13
-Kelas      : Pemrograman Struktur Data Kelas B
-Anggota 1  : inget isi
-Anggota 2  : inegt isi
-Repositori : https://github.com/GungAnggaa/TB-PSD-Kelompok13.git
+Kelompok   : 15
+Kelas      : Pemrograman Struktur Data Kelas E
+Anggota    : Qays Huraibi
+Repositori : https://github.com/Q1cee/TB-PSD-Kelompok15.git
 Video demo : lihat tautan_video.txt
 
 
@@ -202,11 +201,11 @@ dipakai tidak berubah.
 
 12. ALAT BANTU
 --------------------------------------------------------------------------------
-Dalam pengerjaan Tugas Besar ini, saya memanfaatkan bantuan kecerdasan buatan 
-(Claude AI dan Gemini) sebagai mitra diskusi teknis untuk mengatasi berbagai kendala 
-di lapangan. Tantangan utama muncul sejak tahap persiapan lingkungan kerja, 
-mulai dari proses instalasi Ubuntu, mengintegrasikannya dengan Visual Studio Code, 
-hingga menghubungkan proyek ke repositori GitHub melalui Git di dalam VS Code. 
-Selain membantu debugging saat terjadi eror pada konfigurasi Linux dan penulisan kode program, 
-kedua AI ini juga berperan dalam merancang kasus uji (test cases) serta merangkum 
-struktur proyek yang menjadi acuan utama saya dalam menyusun README.md dan Makefile.
+Penyelesaian Tugas Besar ini turut didukung oleh pemanfaatan kecerdasan buatan, 
+yakni Claude AI dan Gemini, sebagai rekan diskusi teknis dalam memecahkan berbagai hambatan pengerjaan.
+Kendala awal sudah dihadapi sejak fase penyiapan lingkungan pengembangan (development environment),
+meliputi instalasi sistem operasi Ubuntu, integrasinya dengan Visual Studio Code, 
+serta sinkronisasi proyek ke repositori GitHub menggunakan Git melalui VS Code. 
+Di samping memfasilitasi proses debugging untuk mengatasi galat pada konfigurasi Linux maupun kode program, 
+kedua AI tersebut juga berkontribusi dalam menyusun skenario pengujian (test cases) 
+dan memetakan struktur proyek yang dijadikan landasan utama saat menulis berkas README.md serta Makefile.

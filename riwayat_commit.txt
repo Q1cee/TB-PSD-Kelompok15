@@ -1,12 +1,12 @@
 71a1ab0 | Q1cee | 2026-12-05 | update : laporan
 81b0076 | Q1cee | 2026-12-05 | Update : Penyesuaian berkas.cpp
-0dc45ed | Q1cee | 2026-12-05 | Tambah Bukti hasil Uji dan Asan Valgrind
-f4b68e8 | Q1cee | 2026-12-05 | Tambah README dan Makefile
-2519b98 | Q1cee | 2026-12-05 | Tambah pengujian otomatis
-be34d79 | Q1cee | 2026-12-05 | Tambah menu interaktif dan main
-b5c9479 | Q1cee | 2026-12-05 | Tambah modul laporan (F7) dan penyimpanan berkas
-c144d1a | Q1cee | 2026-12-05 | Tambah modul anggota dan transaksi (F2, F3, F4, F8)
-be7bc1c | Q1cee | 2026-12-05 | Tambah modul buku (F1, F5, F6)
-f2f892f | Q1cee | 2026-12-05 | Tambah header sipus.h dan modul utilitas
-69c8c05 | Q1cee | 2026-12-05 | commit pertama
-66a96e4 | Q1cee | 2026-12-05 | first commit
+0dc45ed | Q1cee | 2026-12-02 | Tambah Bukti hasil Uji dan Asan Valgrind
+f4b68e8 | Q1cee | 2026-12-02 | Tambah README dan Makefile
+2519b98 | Q1cee | 2026-12-29 | Tambah pengujian otomatis
+be34d79 | Q1cee | 2026-12-28 | Tambah menu interaktif dan main
+b5c9479 | Q1cee | 2026-12-27 | Tambah modul laporan (F7) dan penyimpanan berkas
+c144d1a | Q1cee | 2026-12-25 | Tambah modul anggota dan transaksi (F2, F3, F4, F8)
+be7bc1c | Q1cee | 2026-11-20 | Tambah modul buku (F1, F5, F6)
+f2f892f | Q1cee | 2026-11-16 | Tambah header sipus.h dan modul utilitas
+69c8c05 | Q1cee | 2026-11-14 | commit pertama
+66a96e4 | Q1cee | 2026-11-14 | first commit
