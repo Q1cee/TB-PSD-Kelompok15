@@ -1,3 +1,5 @@
+7719a5a | Q1cee | 2026-12-05 | update : readme dan riwayat commit
+de57990 | Q1cee | 2026-12-05 | make : riwayat commit
 71a1ab0 | Q1cee | 2026-12-05 | update : laporan
 81b0076 | Q1cee | 2026-12-05 | Update : Penyesuaian berkas.cpp
 0dc45ed | Q1cee | 2026-12-02 | Tambah Bukti hasil Uji dan Asan Valgrind
