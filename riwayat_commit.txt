@@ -1,3 +1,6 @@
+0d9ea44 | Q1cee | 2026-12-06 | update : laporan dan readme
+0e7bbc5 | Q1cee | 2026-12-05 | delete : file salah
+18013dc | Q1cee | 2026-12-05 | update : riwayat commit
 7719a5a | Q1cee | 2026-12-05 | update : readme dan riwayat commit
 de57990 | Q1cee | 2026-12-05 | make : riwayat commit
 71a1ab0 | Q1cee | 2026-12-05 | update : laporan
