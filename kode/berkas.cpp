@@ -165,20 +165,20 @@ bool isiDataContoh(DaftarBuku& b, DaftarAnggota& a, DaftarTransaksi& t) {
     if (b.n > 0 || a.n > 0 || t.n > 0) return false;
 
     const Buku buku[] = {
-        {"BK-001", "Algoritma dan Pemrograman", "Budi Santoso", 0, 2023, 3, 0},
-        {"BK-002", "Struktur Data dengan C++", "Wati Lestari", 0, 2024, 2, 0},
-        {"BK-003", "Basis Data Relasional", "Sari Dewi", 1, 2022, 2, 0},
-        {"BK-004", "SQL untuk Pemula", "Agus Pratama", 1, 2021, 1, 0},
-        {"BK-005", "Jaringan Komputer", "Made Wijaya", 2, 2020, 2, 0},
-        {"BK-006", "Kalkulus Dasar", "Ketut Arya", 3, 2019, 3, 0},
-        {"BK-007", "Aljabar Linier", "Putu Ayu", 3, 2022, 1, 0},
-        {"BK-008", "Etika Profesi TI", "Komang Adi", 4, 2023, 2, 0},
+        {"BK-001", "Algoritma dan Pemrograman", "Wawan", 0, 2023, 3, 0},
+        {"BK-002", "Struktur Data dengan C++", "Komang", 0, 2024, 2, 0},
+        {"BK-003", "Basis Data Relasional", "Sari", 1, 2022, 2, 0},
+        {"BK-004", "SQL untuk Pemula", "Agus", 1, 2021, 1, 0},
+        {"BK-005", "Jaringan Komputer", "Wijaya", 2, 2020, 2, 0},
+        {"BK-006", "Kalkulus Dasar", "Arya", 3, 2019, 3, 0},
+        {"BK-007", "Aljabar Linier", "Ayu", 3, 2022, 1, 0},
+        {"BK-008", "Etika Profesi TI", "Muhhamad Adi", 4, 2023, 2, 0},
     };
     const Anggota anggota[] = {
-        {"AG-001", "Nyamprut", "Teknologi Informasi", 0},
-        {"AG-002", "Angga yuda", "Teknologi Informasi", 0},
-        {"AG-003", "Gede Sugeng", "Sistem Informasi", 0},
-        {"AG-004", "Nyoman Wareg", "Teknologi Informasi", 0},
+        {"AG-001", "Diah Mahat", "Teknologi Informasi", 0},
+        {"AG-002", "Lina Permata", "Teknologi Informasi", 0},
+        {"AG-003", "Qays Huraibi", "Sistem Informasi", 0},
+        {"AG-004", "Hayam Muruk", "Teknologi Informasi", 0},
     };
     const ContohPinjam pinjam[] = {
         {"AG-001", "BK-001", {5, 1, 2026}, {10, 1, 2026}},
