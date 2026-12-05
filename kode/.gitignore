@@ -1,0 +1,8 @@
+sipus
+uji
+sipus_asan
+uji_asan
+sipus_data.txt
+*.exe
+*.o
+uji_tmp_sipus.txt
